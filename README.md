@@ -1,6 +1,8 @@
 # Radiologix
 Radiologix is a medical imaging analysis project that uses deep learning models to classify various diseases based on radiology X-rays. The project leverages FastAPI as the backend framework and React for the frontend interface. The backend integrates multiple PyTorch models to provide accurate and fast disease classification, making it useful for healthcare professionals to aid in diagnosis.
 
+### Codebase for training of hosted models - https://github.com/Bhaskar1612/Medical_Imaging_Models
+
 ## Key Features
 
 Backend Framework: Built with FastAPI for high performance and ease of use.
